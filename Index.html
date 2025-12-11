@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Catálogo de ropa navideña para personas: suéteres, pijamas, accesorios y más. Calidad y espíritu festivo desde Granada hacia el mundo.">
+  <meta name="keywords" content="ropa navideña, suéteres, pijamas, accesorios, Navidad, moda festiva, Granada">
+  <meta name="author" content="Tu Nombre o Empresa">
+  <meta name="robots" content="index, follow">
+
+  <title>Ropa navideña para personas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+</head>
+<body id="top">
+  <header>
+    <h1>Ropa navideña para personas</h1>
+    <nav class="menu-flotante">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#tabla">Tabla de tallas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#footer">Pie de página</a></li>
+        <li><a href="#top">Ir arriba</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenidos</h2>
+      <p>Descubre suéteres, pijamas y accesorios navideños para toda la familia. Calidad, comodidad y mucho espíritu festivo. De Granada hacia el mundo esta web para comprar productos navideños es justo lo que estas buscando los mejores precios, las mejores calidades y lo mejor de estas navidades.</p>
+    </section>
+
+    <section id="catalogo">
+      <h2>Catálogo destacado</h2>
+
+      <article>
+        <h3>Suéter navideño clásico</h3>
+        <img src="src/sueter.jpg" alt="suéter navideño clásico con renos y copos" width="200" height="200">
+        <p>Tejido cálido con renos y copos. Un básico para las fiestas.</p>
+        <a href="RopaAnimales.html"><button>Comprar</button></a>
+      </article>
+
+      <article>
+        <h3>Pijama navideña</h3>
+        <img src="src/pijama.jpg" alt="pijama navideña roja con estampados festivos" width="200" height="200">
+        <p>Conjunto suave, ideal para noches de película y chocolate caliente.</p>
+        <a href="RopaAnimales.html"><button>Comprar</button></a>
+      </article>
+
+      <article>
+        <h3>Zapatillas navideñas</h3>
+        <img src="src/zapatillas.jpg" alt="zapatillas navideñas cómodas con motivos festivos" width="200" height="200">
+        <p>Zapatillas cómodas con motivos festivos, perfectas para el invierno.</p>
+        <a href="RopaAnimales.html"><button>Comprar</button></a>
+      </article>
+
+      <article>
+        <h3>Gorro navideño</h3>
+        <img src="src/gorro.jpg" alt="gorro navideño rojo con pompón blanco" width="200" height="200">
+        <p>El clásico gorro rojo con pompón blanco, imprescindible en Navidad.</p>
+        <a href="RopaAnimales.html"><button>Comprar</button></a>
+      </article>
+
+      <article>
+        <h3>Bufanda navideña</h3>
+        <img src="src/bufanda.jpg" alt="bufanda navideña suave y cálida con estampados festivos" width="200" height="200">
+        <p>Bufanda suave y cálida con estampados festivos.</p>
+        <a href="RopaAnimales.html"><button>Comprar</button></a>
+      </article>
+
+      <article>
+        <h3>Guantes navideños</h3>
+        <img src="src/guante.jpg" alt="guantes navideños de lana con diseños festivos" width="200" height="200">
+        <p>Guantes de lana con diseños navideños para mantener tus manos calientes e ir a Sierra Nevada.</p>
+        <a href="RopaAnimales.html"><button>Comprar</button></a>
+      </article>
+    </section>
+
+    <section id="tabla">
+      <h2>Tabla de tallas para personas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Talla</th>
+            <th>Pecho (cm)</th>
+            <th>Cintura (cm)</th>
+            <th>Cadera (cm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>S</td>
+            <td>86-94</td>
+            <td>74-82</td>
+            <td>88-96</td>
+          </tr>
+          <tr>
+            <td>M</td>
+            <td>95-102</td>
+            <td>83-90</td>
+            <td>97-104</td>
+          </tr>
+          <tr>
+            <td>L</td>
+            <td>103-110</td>
+            <td>91-98</td>
+            <td>105-112</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contacto">
+      <h2>Formulario de contacto</h2>
+      <form action="procesar.php" method="POST">
+        <input type="hidden" name="categoria" value="personas">
+        
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" name="nombre" type="text" required>
+        
+        <label for="correo">Correo electrónico:</label>
+        <input id="correo" name="correo" type="email" required>
+        
+        <label for="mensaje">Asunto/Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+        
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <p>&copy; 2025 Ropa navideña. Categoría: Personas</p>
+  </footer>
+</body>
+</html>
